@@ -19,8 +19,32 @@ import infinPoster from '../images/infin-preloader.webp';
 import portPoster from '../images/port-preloader.webp';
 import vodoPoster from '../images/vodopad-preloader.webp';
 import photoEditorPoster from '../images/photoeditor-preloader.webp';
+import radiopeck from '../images/radiopeck_mp4.mp4';
+import radiopeckWebm from '../images/radiopeck_webm.webm';
+import radiopeckPreview from '../images/radiopeck_preview.mp4';
+import radiopeckPreviewWebm from '../images/radiopeck_preview.webm';
+import radiopeckPoster from '../images/radiopeck-preloader.webp';
 
 const projects = [
+    {
+    slug: 'radio',
+    links: {
+      live: 'https://paulmoskow.github.io/radiopeck/',
+      github: 'https://github.com/paulmoskow/radiopeck',
+    },
+    title: 'Search and listen radio online',
+    tags: [
+      { name: 'React', description: 'Station list with search, country filter, built-in player and recently played history' },
+      { name: 'TypeScript', description: 'Typed components and hooks, covered by Vitest tests' },
+      { name: 'Python', description: 'Daily pipeline that cleans a catalogue of ~50,000 live radio streams' },
+      { name: 'Cloudflare', description: 'Feedback form: a Worker forwards messages to a Telegram bot, with rate limiting' },
+    ],
+    poster: radiopeckPoster,
+    video: radiopeck,
+    videoWebm: radiopeckWebm,
+    preview: radiopeckPreview,
+    previewWebm: radiopeckPreviewWebm,
+  },
   {
     slug: 'business',
     links: {
