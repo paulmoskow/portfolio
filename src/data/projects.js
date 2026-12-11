@@ -32,7 +32,7 @@ const projects = [
       live: 'https://paulmoskow.github.io/radiopeck/',
       github: 'https://github.com/paulmoskow/radiopeck',
     },
-    title: 'Search and listen radio online',
+    title: 'App to search and listen radio online',
     tags: [
       { name: 'React', description: 'Station list with search, country filter, built-in player and recently played history' },
       { name: 'TypeScript', description: 'Typed components and hooks, covered by Vitest tests' },
@@ -84,25 +84,6 @@ const projects = [
     previewWebm: vodopadPreviewWebm,
   },
   {
-    slug: 'aboutyou',
-    links: {
-      live: 'https://paulmoskow.github.io/portfolio',
-      github: 'https://github.com/paulmoskow/portfolio',
-    },
-    title: 'Online portfolio for you',
-    tags: [
-      { name: 'HTML', description: 'Responsible for tooltips to enhance user experience (UX)' },
-      { name: 'CSS', description: 'Helps attract users with a dynamic and responsive interface' },
-      { name: 'React', description: 'Enables efficient navigation within the app' },
-      { name: 'Git', description: 'Ensures version control and enhancing communication with team' },
-    ],
-    poster: portPoster,
-    video: portfolio,
-    videoWebm: portfolioWebm,
-    preview: portfolioPreview,
-    previewWebm: portfolioPreviewWebm,
-  },
-  {
     slug: 'photo-editor',
     links: {
       live: 'https://paulmoskow.github.io/meme-editor/',
@@ -120,6 +101,25 @@ const projects = [
     videoWebm: photoEditorWebm,
     preview: photoEditorPreview,
     previewWebm: photoEditorPreviewWebm,
+  },
+  {
+    slug: 'aboutyou',
+    links: {
+      live: 'https://paulmoskow.github.io/portfolio',
+      github: 'https://github.com/paulmoskow/portfolio',
+    },
+    title: 'Online portfolio for you',
+    tags: [
+      { name: 'HTML', description: 'Responsible for tooltips to enhance user experience (UX)' },
+      { name: 'CSS', description: 'Helps attract users with a dynamic and responsive interface' },
+      { name: 'React', description: 'Enables efficient navigation within the app' },
+      { name: 'Git', description: 'Ensures version control and enhancing communication with team' },
+    ],
+    poster: portPoster,
+    video: portfolio,
+    videoWebm: portfolioWebm,
+    preview: portfolioPreview,
+    previewWebm: portfolioPreviewWebm,
   },
 ];
 
